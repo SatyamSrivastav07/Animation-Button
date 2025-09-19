@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCCODEX Animated Button</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="controls">
+        <input type="checkbox" id="slow">
+        <label for="slow">slow motion</label>
+    </div>
+
+    <div class="container">
+        <button class="button">✨ Satyam Srivastav ✨</button>
+        
+        <!-- Animated particles -->
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <script>
+        const slowCheckbox = document.getElementById('slow');
+        const body = document.body;
+
+        slowCheckbox.addEventListener('change', function() {
+            if (this.checked) {
+                body.classList.add('slow-motion');
+            } else {
+                body.classList.remove('slow-motion');
+            }
+        });
+    </script>
+</body>
+</html>
